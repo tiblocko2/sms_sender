@@ -1,0 +1,10 @@
+C:\Users\Admin\Documents\rust_server\sms_sender\target\debug\deps\asn1_rs_derive-06d891c15c3f5049.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\alias.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\container.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\sequence.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\set.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\tostatic.rs
+
+C:\Users\Admin\Documents\rust_server\sms_sender\target\debug\deps\asn1_rs_derive-06d891c15c3f5049.dll: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\alias.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\container.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\sequence.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\set.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\tostatic.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\alias.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\container.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\sequence.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\set.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.6.0\src\tostatic.rs:

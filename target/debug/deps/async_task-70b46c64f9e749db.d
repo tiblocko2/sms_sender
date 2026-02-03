@@ -1,0 +1,11 @@
+C:\Users\Admin\Documents\rust_server\sms_sender\target\debug\deps\async_task-70b46c64f9e749db.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\header.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\raw.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\runnable.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\state.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\task.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\utils.rs
+
+C:\Users\Admin\Documents\rust_server\sms_sender\target\debug\deps\libasync_task-70b46c64f9e749db.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\header.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\raw.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\runnable.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\state.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\task.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\utils.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\header.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\raw.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\runnable.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\state.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\task.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-task-4.7.1\src\utils.rs:

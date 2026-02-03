@@ -1,0 +1,10 @@
+C:\Users\Admin\Documents\rust_server\sms_sender\target\debug\deps\amq_protocol_types-019cbba6c21e9029.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\types.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\value.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\flags.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\generation.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\parsing.rs
+
+C:\Users\Admin\Documents\rust_server\sms_sender\target\debug\deps\libamq_protocol_types-019cbba6c21e9029.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\types.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\value.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\flags.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\generation.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\parsing.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\types.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\value.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\flags.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\generation.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\amq-protocol-types-8.3.1\src\parsing.rs:
